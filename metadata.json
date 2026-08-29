@@ -1,0 +1,6 @@
+{
+  "name": "WhisperWall: Signal",
+  "description": "AI-Powered Early-Warning Platform converting fragmented anonymous reports into meaningful emerging signals with human verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
